@@ -29,13 +29,13 @@
     "react-dom": ">=18"
   },
   "dependencies": {
-    "lucide-react": "^1.22.0"
+    "lucide-react": "^1.96.0"
   },
   "devDependencies": {
     "@types/react": "^19.3.4",
     "react": "^19",
     "tsup": "^9",
     "typescript": "^6",
-    "lucide-react": "^1.90.0"
+    "lucide-react": "^1.96.0"
   }
 }
